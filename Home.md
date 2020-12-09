@@ -1,4 +1,4 @@
 Welcome to the is-83-003 wiki!
 Лабораторна робота №6 з дисципліни "Проектуванная інформаційних систем"
 Виконав: Горбар О. Е. ІС-83
-![](https://github.com/Saldie883/is-83-003/issues/1#issue-760639969)
+![](https://user-images.githubusercontent.com/57323430/101682460-50b74880-3a6c-11eb-908a-495f284c43af.png)
